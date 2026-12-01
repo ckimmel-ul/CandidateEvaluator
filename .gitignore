@@ -14,8 +14,10 @@ pdf2pptinit.py
 *.log
 
 # Generated candidate evaluation outputs & PII
+evaluations_run/
 candidate_evaluations*.json
 candidate_ranking_report*.html
+candidate_report*.html
 data_automation_evaluations*.json
 data_automation_report*.html
 all_applications_*.md
