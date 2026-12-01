@@ -1,0 +1,28 @@
+# Python / venv
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets & local API keys
+pdf2pptinit.py
+.env
+*.pem
+*.key
+
+# Logs
+*.log
+
+# Generated candidate evaluation outputs & PII
+candidate_evaluations*.json
+candidate_ranking_report*.html
+data_automation_evaluations*.json
+data_automation_report*.html
+all_applications_*.md
+system_instructions_Server_Administrator.txt
+
+# Applicant packages & job descriptions (PII)
+*.pdf
+*.docx
+*.doc
+Aeriel_P_Frederick_-_Data_Automation_Specialist/

@@ -1,0 +1,68 @@
+{
+  "job_title": "Data Automation Specialist",
+  "required_dimensions": [
+    {
+      "name": "Bachelor's Degree in Relevant Field",
+      "description": "Bachelor's degree in computer science, statistics, mathematics, or a related field.",
+      "dimension_type": "Required",
+      "max_points": 25
+    },
+    {
+      "name": "Python Programming & Automation Experience",
+      "description": "Demonstrated experience in Python programming with a focus on designing, developing, and maintaining automated workflows.",
+      "dimension_type": "Required",
+      "max_points": 35
+    }
+  ],
+  "preferred_dimensions": [
+    {
+      "name": "SAS Macros, Batch Processing & Scheduling Tools",
+      "description": "Experience with SAS macros, batch processing, and job scheduling tools such as Cron or Control-M.",
+      "dimension_type": "Preferred",
+      "max_points": 8
+    },
+    {
+      "name": "SAS Platforms (Enterprise Guide, Studio, Viya)",
+      "description": "Experience working with SAS Enterprise Guide, SAS Studio, or SAS Viya.",
+      "dimension_type": "Preferred",
+      "max_points": 8
+    },
+    {
+      "name": "Automation Tools & Libraries",
+      "description": "Experience with automation tools and libraries such as Selenium, PyAutoGUI, Robot Framework, or similar.",
+      "dimension_type": "Preferred",
+      "max_points": 6
+    },
+    {
+      "name": "RESTful APIs, Data Integration & Web Scraping",
+      "description": "Experience with RESTful APIs, data integration across systems, and web scraping techniques.",
+      "dimension_type": "Preferred",
+      "max_points": 6
+    },
+    {
+      "name": "Shell Scripting & SQL/NoSQL Databases",
+      "description": "Familiarity with scripting languages (e.g., Shell) and working knowledge of both SQL and NoSQL databases.",
+      "dimension_type": "Preferred",
+      "max_points": 6
+    },
+    {
+      "name": "Master's Degree in Relevant Field",
+      "description": "Master's degree in computer science, statistics, mathematics, or a related field.",
+      "dimension_type": "Preferred",
+      "max_points": 6
+    }
+  ],
+  "duties_and_skills": [
+    "Design, develop, test, and maintain automated workflows using SAS and/or Python to streamline data processing, reporting, and business workflows",
+    "Integrate automation solutions with APIs, databases, third-party systems, and existing infrastructure",
+    "Collaborate with cross-functional teams and stakeholders to define automation needs and identify automation opportunities",
+    "Monitor, troubleshoot, and optimize scheduled jobs, complex automated workflows, and automation scripts",
+    "Maintain thorough documentation of automation processes, system configurations, and codebases",
+    "Ensure data integrity and compliance with internal and external data governance standards",
+    "Write clean, maintainable, and well-documented code using version control systems (e.g., Git)",
+    "Research and implement new tools and techniques to improve automation and scripting",
+    "Monitor automation processes and provide timely performance and issue reports",
+    "Knowledge of database systems and SQL",
+    "Strong analytical, problem-solving, and communication skills with the ability to work independently"
+  ]
+}
